@@ -1,4 +1,42 @@
 {
+  "workbench.editor.enablePreview": false,
+
+  "workbench.editor.customLabels.patterns": {
+    "*/**/{index,fragment,page,route,layout,text,error,utils,styles}.{js,jsx,ts,tsx,css,scss}": "${dirname}/${filename}.${extname}"
+  },
+
+  "javascript.validate.enable": false,
+  "[javascript]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "biomejs.biome",
+  },
+  "[typescript]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "biomejs.biome",
+  },
+  "[typescriptreact]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "[css]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "biomejs.biome",
+  },
+
+  "stylelint.validate": ["css"],
+
+  "editor.codeActionsOnSave": {
+    "source.fixAll.stylelint": "explicit",
+    "source.fixAll.biome": "explicit",
+    "source.organizeImports.biome": "explicit",
+  },
+
   "typescript.tsdk": "node_modules/typescript/lib",
-  "typescript.enablePromptUseWorkspaceTsdk": true
+  "editor.bracketPairColorization.enabled": true,
+  "typescript.tsserver.experimental.enableProjectDiagnostics": true,
+
+  "jest.runMode": {
+    "type": "on-demand"
+  },
+
 }
