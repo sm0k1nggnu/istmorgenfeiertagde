@@ -12,9 +12,7 @@
 
 # TECHNOLOGY COLOPHON
 
-    HTML5, CSS3 (CSS Grid)
-    JavaScript (ES6)
-    Fonts: Rubik, Lobster
-    ESLint
+    Next.js, React, TypeScript, Tailwind CSS
+    Fonts: Rubik, Lobster (next/font / Google Fonts)
     Visual Studio Code
     Git
