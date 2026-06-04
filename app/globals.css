@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --yellow: #ffc600;
+    --red: #e55643;
+    --green: #2b9f5e;
+    --yellow2: #f1c83c;
+    --shadow: #533d4a;
+  }
+
+  html {
+    font-size: 16px;
+  }
+
+  a {
+    color: #000;
+    text-decoration: underline wavy #ffc600;
+  }
+}
